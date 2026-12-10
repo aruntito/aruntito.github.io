@@ -57,9 +57,8 @@ h1, h2, h3, p { margin-top: 0; }
   font-size: 17px; font-weight: 600; letter-spacing: -.02em; text-decoration: none;
 }
 .brand-mark {
-  display: grid; place-items: center; width: 27px; height: 27px;
-  border-radius: 7px; background: linear-gradient(145deg, #2997ff, #7d5cff);
-  font-size: 11px; font-weight: 800; letter-spacing: -.05em;
+  display: block; width: 27px; height: 27px;
+  border-radius: 7px; object-fit: cover;
 }
 .global-nav nav { display: flex; gap: 30px; margin-inline: auto; }
 .global-nav nav a, .nav-github { color: rgba(245,245,247,.82); text-decoration: none; }
