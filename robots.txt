@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aruntito.github.io/sitemap.xml
+Sitemap: https://aruntito.is-a.dev/sitemap.xml
